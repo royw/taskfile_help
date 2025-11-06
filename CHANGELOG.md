@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 ### Changed
+- add PyPI project URL to pyproject.toml (0cb36f9)
 - single source GitHub repo URL from pyproject.toml (bbd802e)
 
 ### Fixed

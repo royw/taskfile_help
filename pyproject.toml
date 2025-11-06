@@ -37,6 +37,7 @@ taskfile-help = "taskfile_help.taskfile_help:main"
 Homepage = "https://github.com/royw/taskfile_help"
 Repository = "https://github.com/royw/taskfile_help"
 Issues = "https://github.com/royw/taskfile_help/issues"
+PyPI = "https://pypi.org/project/taskfile-help/"
 
 [dependency-groups]
 dev = [
