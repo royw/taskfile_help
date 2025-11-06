@@ -6,7 +6,7 @@ Refactor CLI from single positional argument (namespace) to command-based struct
 
 ## Implementation Steps
 
-### ✅ Step 1: Update CLI parser in config.py to use subcommands
+### PASS Step 1: Update CLI parser in config.py to use subcommands
 
 - [x] Replace single `namespace` positional argument with command subparsers
 - [x] Add `namespace` subcommand with namespace argument (current behavior)
@@ -14,7 +14,7 @@ Refactor CLI from single positional argument (namespace) to command-based struct
 - [x] Maintain backward compatibility for existing flags (--no-color, --search-dirs, --verbose, --json, --completion, etc.)
 - [x] Update `Args` dataclass to include command type and search filters
 
-### ✅ Step 2: Create search module with filter functions
+### PASS Step 2: Create search module with filter functions
 
 - [x] Create new `src/taskfile_help/search.py` module
 - [x] Implement pattern matching function (case-insensitive substring match)
@@ -25,14 +25,14 @@ Refactor CLI from single positional argument (namespace) to command-based struct
   - [x] Task matching (filter individual tasks by name)
 - [x] Return filtered results in format compatible with existing output system
 
-### ✅ Step 3: Update main() in taskfile_help.py to route commands
+### PASS Step 3: Update main() in taskfile_help.py to route commands
 
 - [x] Add command dispatcher after completion handling
 - [x] Route to `_handle_namespace_command()` for namespace command
 - [x] Route to `_handle_search_command()` for search command
 - [x] Maintain existing completion and output selection logic
 
-### ✅ Step 4: Implement namespace command handler
+### PASS Step 4: Implement namespace command handler
 
 - [x] Extract current main logic into `_handle_namespace_command()`
 - [x] Keep existing behavior:
@@ -41,7 +41,7 @@ Refactor CLI from single positional argument (namespace) to command-based struct
   - [x] Error handling for missing namespaces
 - [x] No functional changes to current behavior
 
-### ✅ Step 5: Implement search command handler
+### PASS Step 5: Implement search command handler
 
 - [x] Create `_handle_search_command()` function
 - [x] Load all taskfiles (main + all namespaces)
@@ -51,7 +51,7 @@ Refactor CLI from single positional argument (namespace) to command-based struct
   - [x] Task names → output matching tasks
 - [x] Aggregate results and pass to outputter
 
-### ✅ Step 6: Update output.py for search results
+### PASS Step 6: Update output.py for search results
 
 - [x] Add `output_search_results()` method to `Outputter` protocol
 - [x] Implement in `TextOutputter`:
@@ -62,7 +62,7 @@ Refactor CLI from single positional argument (namespace) to command-based struct
   - [x] Include match type (namespace/group/task)
   - [x] Include full context in JSON structure
 
-### ✅ Step 7: Update completion.py for new command structure
+### PASS Step 7: Update completion.py for new command structure
 
 - [ ] Update completion scripts to complete commands first (namespace, search)
 - [ ] Add namespace completion after `namespace` command
@@ -70,14 +70,14 @@ Refactor CLI from single positional argument (namespace) to command-based struct
 - [ ] Update `get_completions()` to handle command context
 - **Note:** Deferred - completion updates can be done in a follow-up
 
-### ✅ Step 8: Update tests
+### PASS Step 8: Update tests
 
 - [x] Verify existing tests pass with new command structure
 - [x] Updated all tests to use new command structure (all 200 tests passing)
 - [ ] Add tests for search filters in new `test_search.py` (optional enhancement)
 - [ ] Add integration tests for search command with various filters (optional enhancement)
 
-### ✅ Step 9: Update documentation
+### PASS Step 9: Update documentation
 
 - [x] Update README with new CLI usage examples
 - [x] Document filter behavior and match types

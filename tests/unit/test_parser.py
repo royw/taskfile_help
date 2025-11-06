@@ -357,7 +357,7 @@ tasks:
 
 tasks:
   build:
-    desc: Build the project 🚀
+    desc: Build the project DEPLOY
     cmds:
       - echo "Building..."
 """, encoding="utf-8")
@@ -365,4 +365,4 @@ tasks:
         tasks = parse_taskfile(taskfile, "", mock_outputter)
         
         assert len(tasks) == 1
-        assert tasks[0] == ("Other", "build", "Build the project 🚀")
+        assert tasks[0] == ("Other", "build", "Build the project DEPLOY")

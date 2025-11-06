@@ -70,6 +70,10 @@ vars:
   PYTHON_VERSION:
     sh: cat .python-version | head -n1
 
+  # GitHub repository URL from pyproject.toml (single source of truth)
+  GITHUB_REPO:
+    sh: python3 -c "import tomllib; f = open('pyproject.toml', 'rb'); data = tomllib.load(f); f.close(); print(data['project']['urls']['Repository'])"
+
   # Global emoji replacements dictionary - single source of truth
   # Format: "emoji:replacement emoji:replacement ..."
   # Used by both lint:emoji (keys) and fix:emoji (full mapping)

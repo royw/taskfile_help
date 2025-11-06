@@ -131,7 +131,7 @@ tasks:
       - echo "   3. Create GitHub release with assets"
       - echo "   4. Publish to PyPI"
       - echo ""
-      - echo "Monitor progress at https://github.com/royw/appimage-updater/actions"
+      - echo "Monitor progress at {{.GITHUB_REPO}}/actions"
     silent: true
 
   pypi-test:

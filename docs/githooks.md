@@ -139,34 +139,34 @@ git log -1 --stat
 
 Runs **before** the commit is created:
 
-1. ✅ Validates commit message format
-1. ✅ Checks against allowed types
-1. ✅ Rejects invalid messages with helpful error
-1. ✅ Allows merge and revert commits
-1. ✅ Prevents commits with bad format
+1. PASS Validates commit message format
+1. PASS Checks against allowed types
+1. PASS Rejects invalid messages with helpful error
+1. PASS Allows merge and revert commits
+1. PASS Prevents commits with bad format
 
 **Example:**
 
 ```bash
 # Invalid commit - rejected
 git commit -m "added new feature"
-# ❌ ERROR: Commit message does not follow conventional commit format!
+# FAIL ERROR: Commit message does not follow conventional commit format!
 
 # Valid commit - accepted
 git commit -m "feat: add new feature"
-# ✅ Commit created
+# PASS Commit created
 ```
 
 ### post-commit Hook
 
 Runs **after** the commit is created:
 
-1. ✅ Parses the commit message
-1. ✅ Determines the appropriate CHANGELOG section
-1. ✅ Adds an entry with commit hash
-1. ✅ Amends the commit to include CHANGELOG
-1. ✅ Prevents infinite loops
-1. ✅ Skips non-conventional commits
+1. PASS Parses the commit message
+1. PASS Determines the appropriate CHANGELOG section
+1. PASS Adds an entry with commit hash
+1. PASS Amends the commit to include CHANGELOG
+1. PASS Prevents infinite loops
+1. PASS Skips non-conventional commits
 
 **Example:**
 

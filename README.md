@@ -289,9 +289,9 @@ If both files exist, `taskfile_help.yml` takes precedence.
 
 | Option | CLI Flag | Environment Variable(s) | Config File | .env File | Default |
 |--------|----------|------------------------|-------------|-----------|---------|
-| **search-dirs** | `--search-dirs`, `-s` | `TASKFILE_HELP_SEARCH_DIRS` | `search-dirs` | ✓ | Current directory |
-| **no-color** | `--no-color` | `NO_COLOR`, `TASKFILE_HELP_NO_COLOR` | `no-color` | ✓ | Auto-detect TTY |
-| **group-pattern** | `--group-pattern` | `TASKFILE_HELP_GROUP_PATTERN` | `group-pattern` | ✓ | `\s*#\s*===\s*(.+?)\s*===` |
+| **search-dirs** | `--search-dirs`, `-s` | `TASKFILE_HELP_SEARCH_DIRS` | `search-dirs` | DONE | Current directory |
+| **no-color** | `--no-color` | `NO_COLOR`, `TASKFILE_HELP_NO_COLOR` | `no-color` | DONE | Auto-detect TTY |
+| **group-pattern** | `--group-pattern` | `TASKFILE_HELP_GROUP_PATTERN` | `group-pattern` | DONE | `\s*#\s*===\s*(.+?)\s*===` |
 | **verbose** | `--verbose`, `-v` | - | - | - | `false` |
 | **json** | `--json` | - | - | - | `false` |
 
