@@ -31,6 +31,7 @@ pattern: `# === <group name> ===` and all tasks following the comment belong to 
 - [Documentation](https://royw.github.io/taskfile_help/)
 - [GitHub Repository](https://github.com/royw/taskfile_help)
 - [Issue Tracker](https://github.com/royw/taskfile_help/issues)
+- [PyPI](https://pypi.org/project/taskfile-help/)
 
 ## Installation
 
