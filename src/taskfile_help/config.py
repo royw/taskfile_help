@@ -9,9 +9,9 @@ from dataclasses import dataclass
 import os
 from pathlib import Path
 import sys
+import tomllib
 from typing import Any, Protocol
 
-import tomli
 import yaml
 
 from taskfile_help.two_step_parser import TwoStepParser
@@ -58,7 +58,7 @@ class PyProjectConfigFile:
 
         try:
             with open(self.file_path, "rb") as f:
-                data: dict[str, Any] = tomli.load(f)
+                data: dict[str, Any] = tomllib.load(f)
                 tool_section: dict[str, Any] = data.get("tool", {})
                 config: dict[str, Any] = tool_section.get("taskfile-help", {})
                 return config
